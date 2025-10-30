@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# venv
+backend/.venv/
+frontend/node_modules/
+
+# Environment
+*.env
+backend/.env
+frontend/.env
+
+# tests
+backend/tests/integration/test_results.json
+
+# editor
+.vscode/

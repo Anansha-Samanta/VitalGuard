@@ -1,0 +1,117 @@
+﻿[
+    {
+        "payload":  {
+                        "current":  2,
+                        "uptime_hours":  120,
+                        "error_count_last_24h":  1,
+                        "temperature":  70,
+                        "voltage":  230,
+                        "vibration":  0.6
+                    },
+        "response":  {
+                         "features":  {
+                                          "current":  2.0,
+                                          "error_count_last_24h":  1.0,
+                                          "temperature":  70.0,
+                                          "uptime_hours":  120.0,
+                                          "vibration":  0.6,
+                                          "voltage":  230.0
+                                      },
+                         "prob":  0.38,
+                         "risk":  "Low"
+                     },
+        "timestamp":  "2025-10-30T22:10:58.0739809+05:30"
+    },
+    {
+        "payload":  {
+                        "current":  10,
+                        "uptime_hours":  720,
+                        "error_count_last_24h":  5,
+                        "temperature":  90,
+                        "voltage":  220,
+                        "vibration":  1.5
+                    },
+        "response":  {
+                         "features":  {
+                                          "current":  10.0,
+                                          "error_count_last_24h":  5.0,
+                                          "temperature":  90.0,
+                                          "uptime_hours":  720.0,
+                                          "vibration":  1.5,
+                                          "voltage":  220.0
+                                      },
+                         "prob":  0.525,
+                         "risk":  "Medium"
+                     },
+        "timestamp":  "2025-10-30T22:10:58.0878249+05:30"
+    },
+    {
+        "payload":  {
+                        "current":  20,
+                        "uptime_hours":  1000,
+                        "error_count_last_24h":  15,
+                        "temperature":  150,
+                        "voltage":  110,
+                        "vibration":  3
+                    },
+        "response":  {
+                         "features":  {
+                                          "current":  20.0,
+                                          "error_count_last_24h":  15.0,
+                                          "temperature":  150.0,
+                                          "uptime_hours":  1000.0,
+                                          "vibration":  3.0,
+                                          "voltage":  110.0
+                                      },
+                         "prob":  0.9,
+                         "risk":  "High"
+                     },
+        "timestamp":  "2025-10-30T22:10:58.1129627+05:30"
+    },
+    {
+        "payload":  {
+                        "current":  0.1,
+                        "uptime_hours":  10,
+                        "error_count_last_24h":  0,
+                        "temperature":  30,
+                        "voltage":  5,
+                        "vibration":  0.1
+                    },
+        "response":  {
+                         "features":  {
+                                          "current":  0.1,
+                                          "error_count_last_24h":  0.0,
+                                          "temperature":  30.0,
+                                          "uptime_hours":  10.0,
+                                          "vibration":  0.1,
+                                          "voltage":  5.0
+                                      },
+                         "prob":  0.155,
+                         "risk":  "Low"
+                     },
+        "timestamp":  "2025-10-30T22:10:58.1237811+05:30"
+    },
+    {
+        "payload":  {
+                        "current":  5,
+                        "uptime_hours":  50000,
+                        "error_count_last_24h":  50,
+                        "temperature":  200,
+                        "voltage":  240,
+                        "vibration":  5
+                    },
+        "response":  {
+                         "features":  {
+                                          "current":  5.0,
+                                          "error_count_last_24h":  50.0,
+                                          "temperature":  200.0,
+                                          "uptime_hours":  50000.0,
+                                          "vibration":  5.0,
+                                          "voltage":  240.0
+                                      },
+                         "prob":  1.0,
+                         "risk":  "High"
+                     },
+        "timestamp":  "2025-10-30T22:10:58.1291408+05:30"
+    }
+]

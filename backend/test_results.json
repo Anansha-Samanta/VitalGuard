@@ -1,0 +1,67 @@
+﻿[
+    {
+        "payload":  {
+                        "current":  2,
+                        "uptime_hours":  120,
+                        "error_count_last_24h":  1,
+                        "temperature":  70,
+                        "voltage":  230,
+                        "vibration":  0.6
+                    },
+        "response":  null,
+        "error":  "Unable to connect to the remote server",
+        "timestamp":  "2025-10-30T20:40:08.1237830+05:30"
+    },
+    {
+        "payload":  {
+                        "current":  10,
+                        "uptime_hours":  720,
+                        "error_count_last_24h":  5,
+                        "temperature":  90,
+                        "voltage":  220,
+                        "vibration":  1.5
+                    },
+        "response":  null,
+        "error":  "Unable to connect to the remote server",
+        "timestamp":  "2025-10-30T20:40:10.1898284+05:30"
+    },
+    {
+        "payload":  {
+                        "current":  20,
+                        "uptime_hours":  1000,
+                        "error_count_last_24h":  15,
+                        "temperature":  150,
+                        "voltage":  110,
+                        "vibration":  3
+                    },
+        "response":  null,
+        "error":  "Unable to connect to the remote server",
+        "timestamp":  "2025-10-30T20:40:12.2483206+05:30"
+    },
+    {
+        "payload":  {
+                        "current":  0.1,
+                        "uptime_hours":  10,
+                        "error_count_last_24h":  0,
+                        "temperature":  30,
+                        "voltage":  5,
+                        "vibration":  0.1
+                    },
+        "response":  null,
+        "error":  "Unable to connect to the remote server",
+        "timestamp":  "2025-10-30T20:40:14.2901422+05:30"
+    },
+    {
+        "payload":  {
+                        "current":  5,
+                        "uptime_hours":  50000,
+                        "error_count_last_24h":  50,
+                        "temperature":  200,
+                        "voltage":  240,
+                        "vibration":  5
+                    },
+        "response":  null,
+        "error":  "Unable to connect to the remote server",
+        "timestamp":  "2025-10-30T20:40:16.3247481+05:30"
+    }
+]
