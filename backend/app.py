@@ -8,6 +8,8 @@ from dotenv import load_dotenv
 import traceback
 import logging
 import pandas as pd
+from time import time
+from collections import deque
 
 load_dotenv()
 LLM_KEY = os.getenv("LLM_KEY")
@@ -99,6 +101,37 @@ def validate_features(payload):
     missing = [f for f in FEATURE_ORDER if f not in payload]
     return missing
 
+# --------------------
+# Metrics & timing helpers
+# --------------------
+METRICS = {
+    "requests_total": 0,
+    "predict_requests": 0,
+    "explain_requests": 0,
+    "simulate_requests": 0,
+    "latencies_ms": deque(maxlen=1000)  # last 1000 latencies in ms
+}
+
+def record_latency(ms):
+    try:
+        METRICS["latencies_ms"].append(float(ms))
+    except Exception:
+        pass
+
+def latency_stats():
+    arr = list(METRICS["latencies_ms"])
+    if not arr:
+        return {"median_ms": None, "p95_ms": None, "count": 0}
+    arr_sorted = sorted(arr)
+    n = len(arr_sorted)
+    median = arr_sorted[n//2]
+    p95_idx = max(0, int(n*0.95)-1) if n > 1 else n-1
+    p95 = arr_sorted[p95_idx]
+    return {"median_ms": float(median), "p95_ms": float(p95), "count": n}
+
+# --------------------
+# Prediction utility
+# --------------------
 def predict_from_payload(payload):
     """
     Build feature vector in fixed order, apply scaling/preprocessing depending on model type,
@@ -151,6 +184,9 @@ def predict_from_payload(payload):
     risk = "High" if prob > 0.70 else ("Medium" if prob > 0.40 else "Low")
     return {"prob": round(prob, 4), "risk": risk, "features": dict(zip(FEATURE_ORDER, features))}
 
+# --------------------
+# Endpoints
+# --------------------
 @app.route("/", methods=["GET"])
 def root():
     return jsonify({"message": "VitalGuard backend is running. Use /predict or /health endpoints."}), 200
@@ -169,37 +205,71 @@ def health():
 
 @app.route("/predict", methods=["POST"])
 def predict():
-    payload = request.json or {}
-    # Validate payload features early to give a helpful error
-    missing = validate_features(payload)
-    if missing:
-        return jsonify({"error": "Missing features", "missing": missing}), 400
-    result = predict_from_payload(payload)
-    return jsonify(result), 200
+    start_time = time()
+    METRICS["requests_total"] += 1
+    METRICS["predict_requests"] += 1
+    try:
+        payload = request.json or {}
+        missing = validate_features(payload)
+        if missing:
+            return jsonify({"error": "Missing features", "missing": missing}), 400
+        result = predict_from_payload(payload)
+        return jsonify(result), 200
+    finally:
+        elapsed_ms = (time() - start_time) * 1000.0
+        record_latency(elapsed_ms)
 
 @app.route("/explain", methods=["POST"])
 def explain():
-    body = request.json or {}
-    telemetry = body.get("telemetry", {})
-    prediction = body.get("prediction", {})
-    # Build safe prompt for LLM
-    prompt = (f"You are a biomedical equipment maintenance assistant. Prioritize patient safety. "
-              f"Telemetry: {telemetry}. Prediction: {prediction}. Provide: 1) one-sentence summary, "
-              "2) safe next steps (non-invasive first), 3) technician checks, 4) logs to collect.")
-    # TODO: call LLM provider (OpenAI / Gemini) here using LLM_KEY
-    llm_text = ("[LLM MOCK] Device shows elevated temperature and vibration. Suggest inspect motor assembly, "
-                "check cooling vents, record runtime logs, and escalate to human technician if critical.")
-    return jsonify({"explanation": llm_text, "prompt_used": prompt}), 200
+    start_time = time()
+    METRICS["requests_total"] += 1
+    METRICS["explain_requests"] += 1
+    try:
+        body = request.json or {}
+        telemetry = body.get("telemetry", {})
+        prediction = body.get("prediction", {})
+        # Build safe prompt for LLM
+        prompt = (f"You are a biomedical equipment maintenance assistant. Prioritize patient safety. "
+                  f"Telemetry: {telemetry}. Prediction: {prediction}. Provide: 1) one-sentence summary, "
+                  "2) safe next steps (non-invasive first), 3) technician checks, 4) logs to collect.")
+        # TODO: call LLM provider (OpenAI / Gemini) here using LLM_KEY
+        llm_text = ("[LLM MOCK] Device shows elevated temperature and vibration. Suggest inspect motor assembly, "
+                    "check cooling vents, record runtime logs, and escalate to human technician if critical.")
+        return jsonify({"explanation": llm_text, "prompt_used": prompt}), 200
+    finally:
+        elapsed_ms = (time() - start_time) * 1000.0
+        record_latency(elapsed_ms)
 
 @app.route("/simulate_fix", methods=["POST"])
 def simulate_fix():
-    body = request.json or {}
-    # Return safe simulation of commands (do not execute anything)
-    simulated = {
-        "simulated_fix": "Check cooling fan, clean vents, schedule technician check; DO NOT power off critical devices via API.",
-        "note": "Simulation only — no action executed."
+    start_time = time()
+    METRICS["requests_total"] += 1
+    METRICS["simulate_requests"] += 1
+    try:
+        body = request.json or {}
+        # Return safe simulation of commands (do not execute anything)
+        simulated = {
+            "simulated_fix": "Check cooling fan, clean vents, schedule technician check; DO NOT power off critical devices via API.",
+            "note": "Simulation only — no action executed."
+        }
+        return jsonify(simulated), 200
+    finally:
+        elapsed_ms = (time() - start_time) * 1000.0
+        record_latency(elapsed_ms)
+
+@app.route("/metrics", methods=["GET"])
+def metrics():
+    stats = latency_stats()
+    data = {
+        "requests_total": METRICS["requests_total"],
+        "predict_requests": METRICS["predict_requests"],
+        "explain_requests": METRICS["explain_requests"],
+        "simulate_requests": METRICS["simulate_requests"],
+        "latency_median_ms": stats["median_ms"],
+        "latency_p95_ms": stats["p95_ms"],
+        "latency_count": stats["count"]
     }
-    return jsonify(simulated), 200
+    return jsonify(data), 200
 
 if __name__ == "__main__":
     port = int(os.getenv("FLASK_PORT", 5000))
