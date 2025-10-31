@@ -1,0 +1,3421 @@
+{
+  "stats": {
+    "count": 200,
+    "median_ms": 17.0440673828125,
+    "p95_ms": 33.80250930786133,
+    "min_ms": 6.867170333862305,
+    "max_ms": 73.42410087585449,
+    "failures": 0
+  },
+  "raw": [
+    {
+      "i": 0,
+      "latency_ms": 15.702486038208008,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 1,
+      "latency_ms": 33.81156921386719,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 2,
+      "latency_ms": 20.473957061767578,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 3,
+      "latency_ms": 15.625238418579102,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 4,
+      "latency_ms": 11.98434829711914,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 5,
+      "latency_ms": 16.641855239868164,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 6,
+      "latency_ms": 73.42410087585449,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 7,
+      "latency_ms": 8.723020553588867,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 8,
+      "latency_ms": 24.027347564697266,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 9,
+      "latency_ms": 11.333227157592773,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 10,
+      "latency_ms": 19.07515525817871,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 11,
+      "latency_ms": 17.650365829467773,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 12,
+      "latency_ms": 16.022920608520508,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 13,
+      "latency_ms": 15.655517578125,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 14,
+      "latency_ms": 15.02680778503418,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 15,
+      "latency_ms": 23.577451705932617,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 16,
+      "latency_ms": 8.862733840942383,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 17,
+      "latency_ms": 39.215803146362305,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 18,
+      "latency_ms": 7.834911346435547,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 19,
+      "latency_ms": 28.927326202392578,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 20,
+      "latency_ms": 21.288633346557617,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 21,
+      "latency_ms": 34.128665924072266,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 22,
+      "latency_ms": 23.43916893005371,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 23,
+      "latency_ms": 38.49172592163086,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 24,
+      "latency_ms": 23.273468017578125,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 25,
+      "latency_ms": 20.585060119628906,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 26,
+      "latency_ms": 13.56053352355957,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 27,
+      "latency_ms": 16.707897186279297,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 28,
+      "latency_ms": 16.950368881225586,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 29,
+      "latency_ms": 29.732465744018555,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 30,
+      "latency_ms": 19.01865005493164,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 31,
+      "latency_ms": 9.114980697631836,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 32,
+      "latency_ms": 14.583110809326172,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 33,
+      "latency_ms": 13.926506042480469,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 34,
+      "latency_ms": 9.928464889526367,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 35,
+      "latency_ms": 19.25826072692871,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 36,
+      "latency_ms": 12.855052947998047,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 37,
+      "latency_ms": 18.102407455444336,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 38,
+      "latency_ms": 20.468950271606445,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 39,
+      "latency_ms": 12.901782989501953,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 40,
+      "latency_ms": 23.169279098510742,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 41,
+      "latency_ms": 14.972209930419922,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 42,
+      "latency_ms": 16.086101531982422,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 43,
+      "latency_ms": 24.80030059814453,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 44,
+      "latency_ms": 19.011497497558594,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 45,
+      "latency_ms": 14.531135559082031,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 46,
+      "latency_ms": 20.239830017089844,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 47,
+      "latency_ms": 16.906023025512695,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 48,
+      "latency_ms": 22.472858428955078,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 49,
+      "latency_ms": 23.01645278930664,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 50,
+      "latency_ms": 21.630287170410156,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 51,
+      "latency_ms": 19.921064376831055,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 52,
+      "latency_ms": 18.87226104736328,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 53,
+      "latency_ms": 23.448467254638672,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 54,
+      "latency_ms": 21.228313446044922,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 55,
+      "latency_ms": 16.130447387695312,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 56,
+      "latency_ms": 20.56121826171875,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 57,
+      "latency_ms": 16.648530960083008,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 58,
+      "latency_ms": 19.630908966064453,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 59,
+      "latency_ms": 23.974895477294922,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 60,
+      "latency_ms": 19.562482833862305,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 61,
+      "latency_ms": 18.959999084472656,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 62,
+      "latency_ms": 14.493703842163086,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 63,
+      "latency_ms": 24.70684051513672,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 64,
+      "latency_ms": 20.514249801635742,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 65,
+      "latency_ms": 38.66386413574219,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 66,
+      "latency_ms": 21.086454391479492,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 67,
+      "latency_ms": 18.296003341674805,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 68,
+      "latency_ms": 13.536691665649414,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 69,
+      "latency_ms": 29.532909393310547,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 70,
+      "latency_ms": 20.074844360351562,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 71,
+      "latency_ms": 14.464855194091797,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 72,
+      "latency_ms": 25.851964950561523,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 73,
+      "latency_ms": 40.23337364196777,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 74,
+      "latency_ms": 13.657331466674805,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 75,
+      "latency_ms": 26.32927894592285,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 76,
+      "latency_ms": 25.396347045898438,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 77,
+      "latency_ms": 22.72629737854004,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 78,
+      "latency_ms": 17.538070678710938,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 79,
+      "latency_ms": 13.445854187011719,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 80,
+      "latency_ms": 11.777162551879883,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 81,
+      "latency_ms": 6.867170333862305,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 82,
+      "latency_ms": 16.233444213867188,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 83,
+      "latency_ms": 14.438390731811523,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 84,
+      "latency_ms": 12.305021286010742,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 85,
+      "latency_ms": 17.06671714782715,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 86,
+      "latency_ms": 11.914491653442383,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 87,
+      "latency_ms": 15.750408172607422,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 88,
+      "latency_ms": 8.116722106933594,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 89,
+      "latency_ms": 19.953489303588867,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 90,
+      "latency_ms": 16.126394271850586,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 91,
+      "latency_ms": 17.584800720214844,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 92,
+      "latency_ms": 8.555173873901367,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 93,
+      "latency_ms": 16.27826690673828,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 94,
+      "latency_ms": 23.1015682220459,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 95,
+      "latency_ms": 18.545866012573242,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 96,
+      "latency_ms": 29.37173843383789,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 97,
+      "latency_ms": 14.967203140258789,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 98,
+      "latency_ms": 17.811059951782227,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 99,
+      "latency_ms": 15.005111694335938,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 100,
+      "latency_ms": 15.52128791809082,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 101,
+      "latency_ms": 20.437240600585938,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 102,
+      "latency_ms": 36.04531288146973,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 103,
+      "latency_ms": 16.012191772460938,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 104,
+      "latency_ms": 15.173912048339844,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 105,
+      "latency_ms": 27.060270309448242,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 106,
+      "latency_ms": 17.114877700805664,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 107,
+      "latency_ms": 36.12494468688965,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 108,
+      "latency_ms": 16.620397567749023,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 109,
+      "latency_ms": 18.65983009338379,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 110,
+      "latency_ms": 18.527984619140625,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 111,
+      "latency_ms": 20.98679542541504,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 112,
+      "latency_ms": 18.387794494628906,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 113,
+      "latency_ms": 8.440732955932617,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 114,
+      "latency_ms": 27.220964431762695,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 115,
+      "latency_ms": 26.96084976196289,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 116,
+      "latency_ms": 17.84658432006836,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 117,
+      "latency_ms": 15.094518661499023,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 118,
+      "latency_ms": 43.24698448181152,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 119,
+      "latency_ms": 17.888545989990234,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 120,
+      "latency_ms": 26.020050048828125,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 121,
+      "latency_ms": 22.161483764648438,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 122,
+      "latency_ms": 17.418861389160156,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 123,
+      "latency_ms": 10.834932327270508,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 124,
+      "latency_ms": 11.002063751220703,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 125,
+      "latency_ms": 17.091751098632812,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 126,
+      "latency_ms": 20.074129104614258,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 127,
+      "latency_ms": 15.566349029541016,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 128,
+      "latency_ms": 23.869991302490234,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 129,
+      "latency_ms": 12.372493743896484,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 130,
+      "latency_ms": 13.726472854614258,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 131,
+      "latency_ms": 12.105226516723633,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 132,
+      "latency_ms": 14.050006866455078,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 133,
+      "latency_ms": 11.978626251220703,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 134,
+      "latency_ms": 15.158414840698242,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 135,
+      "latency_ms": 15.552759170532227,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 136,
+      "latency_ms": 14.044761657714844,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 137,
+      "latency_ms": 12.041807174682617,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 138,
+      "latency_ms": 14.048337936401367,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 139,
+      "latency_ms": 10.014772415161133,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 140,
+      "latency_ms": 16.98780059814453,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 141,
+      "latency_ms": 11.229276657104492,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 142,
+      "latency_ms": 16.47210121154785,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 143,
+      "latency_ms": 20.353078842163086,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 144,
+      "latency_ms": 11.133193969726562,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 145,
+      "latency_ms": 18.735408782958984,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 146,
+      "latency_ms": 13.240575790405273,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 147,
+      "latency_ms": 10.035991668701172,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 148,
+      "latency_ms": 12.046337127685547,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 149,
+      "latency_ms": 13.643741607666016,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 150,
+      "latency_ms": 14.042377471923828,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 151,
+      "latency_ms": 14.045476913452148,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 152,
+      "latency_ms": 11.16943359375,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 153,
+      "latency_ms": 24.200439453125,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 154,
+      "latency_ms": 10.35618782043457,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 155,
+      "latency_ms": 9.016990661621094,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 156,
+      "latency_ms": 16.22605323791504,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 157,
+      "latency_ms": 11.084556579589844,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 158,
+      "latency_ms": 13.167858123779297,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 159,
+      "latency_ms": 16.030311584472656,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 160,
+      "latency_ms": 15.735626220703125,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 161,
+      "latency_ms": 9.862422943115234,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 162,
+      "latency_ms": 17.639636993408203,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 163,
+      "latency_ms": 10.46299934387207,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 164,
+      "latency_ms": 17.24076271057129,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 165,
+      "latency_ms": 18.53346824645996,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 166,
+      "latency_ms": 25.429725646972656,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 167,
+      "latency_ms": 18.876075744628906,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 168,
+      "latency_ms": 20.08819580078125,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 169,
+      "latency_ms": 16.1130428314209,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 170,
+      "latency_ms": 20.838499069213867,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 171,
+      "latency_ms": 14.919281005859375,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 172,
+      "latency_ms": 33.80250930786133,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 173,
+      "latency_ms": 21.07715606689453,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 174,
+      "latency_ms": 12.816190719604492,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 175,
+      "latency_ms": 24.80769157409668,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 176,
+      "latency_ms": 14.988183975219727,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 177,
+      "latency_ms": 16.13473892211914,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 178,
+      "latency_ms": 25.867938995361328,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 179,
+      "latency_ms": 21.6829776763916,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 180,
+      "latency_ms": 17.02141761779785,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 181,
+      "latency_ms": 18.601417541503906,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 182,
+      "latency_ms": 12.069225311279297,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 183,
+      "latency_ms": 21.657705307006836,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 184,
+      "latency_ms": 12.131214141845703,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 185,
+      "latency_ms": 18.27383041381836,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 186,
+      "latency_ms": 21.249055862426758,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 187,
+      "latency_ms": 16.736507415771484,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 188,
+      "latency_ms": 16.78943634033203,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 189,
+      "latency_ms": 10.286331176757812,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 190,
+      "latency_ms": 25.313615798950195,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 191,
+      "latency_ms": 12.66789436340332,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 192,
+      "latency_ms": 16.19744300842285,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 193,
+      "latency_ms": 15.503644943237305,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 194,
+      "latency_ms": 17.496109008789062,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 195,
+      "latency_ms": 16.125917434692383,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 196,
+      "latency_ms": 21.608591079711914,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 197,
+      "latency_ms": 33.21123123168945,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 198,
+      "latency_ms": 11.14344596862793,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    },
+    {
+      "i": 199,
+      "latency_ms": 18.396377563476562,
+      "ok": true,
+      "body": {
+        "features": {
+          "current": 2.1,
+          "error_count_last_24h": 1.0,
+          "temperature": 65.0,
+          "uptime_hours": 150.0,
+          "vibration": 0.5,
+          "voltage": 220.0
+        },
+        "prob": 0.35,
+        "risk": "Low"
+      }
+    }
+  ],
+  "payload": {
+    "voltage": 220,
+    "current": 2.1,
+    "temperature": 65,
+    "vibration": 0.5,
+    "uptime_hours": 150,
+    "error_count_last_24h": 1
+  },
+  "timestamp": 1761921744.2030478
+}
