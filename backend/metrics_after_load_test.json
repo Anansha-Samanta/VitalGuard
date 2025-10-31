@@ -1,0 +1,9 @@
+﻿{
+    "explain_requests":  1,
+    "latency_count":  102,
+    "latency_median_ms":  6.5631866455078125,
+    "latency_p95_ms":  13.663053512573242,
+    "predict_requests":  101,
+    "requests_total":  102,
+    "simulate_requests":  0
+}

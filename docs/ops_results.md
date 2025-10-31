@@ -1,7 +1,7 @@
-﻿# Ops & Demo Results
+﻿## Load test (100 predict calls) - VitalGuard
 
-- Quick latency (10 requests): docs/latency_quick_results.json
-- Integration test output: docs/test_run_output.txt
-- Health check output: docs/health.json
-
-Generated on: 2025-10-31 19:21:38
+- Date: 2025-10-31
+- Calls: 101 predict, 1 explain
+- Median latency: 6.5631866455078125 ms
+- 95th percentile latency: 13.663053512573242 ms
+- Notes: Local dev machine; backend served via Flask + joblib pipeline (vitalguard_pipeline.joblib)
