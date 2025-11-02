@@ -1,0 +1,8 @@
+{
+  "model_loaded": true,
+  "model_path": "D:\\DUSTU\\SRM KTR 2023\\VitalGuard\\backend\\model\\vitalguard_pipeline.joblib",
+  "model_type": "pipeline",
+  "preprocessor_loaded": false,
+  "scaler_loaded": false,
+  "status": "ok"
+}
