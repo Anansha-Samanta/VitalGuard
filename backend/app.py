@@ -11,6 +11,11 @@ import pandas as pd
 from time import time
 from collections import deque
 
+# --- New imports for async persistence ---
+import threading
+from metrics_persist import persist_snapshot
+# ----------------------------------------
+
 load_dotenv()
 LLM_KEY = os.getenv("LLM_KEY")
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "openai")
@@ -130,6 +135,31 @@ def latency_stats():
     return {"median_ms": float(median), "p95_ms": float(p95), "count": n}
 
 # --------------------
+# Async persistence helper (Option B)
+# --------------------
+def _maybe_persist_metrics_async():
+    """
+    Build a plain dict snapshot of current metrics and persist in background.
+    Non-blocking and safe for demo/local runs.
+    """
+    try:
+        lat_stats = latency_stats()
+        snapshot = {
+            "requests_total": METRICS.get("requests_total", 0),
+            "predict_requests": METRICS.get("predict_requests", 0),
+            "explain_requests": METRICS.get("explain_requests", 0),
+            "simulate_requests": METRICS.get("simulate_requests", 0),
+            "latency_median_ms": lat_stats.get("median_ms"),
+            "latency_p95_ms": lat_stats.get("p95_ms"),
+            "latency_count": lat_stats.get("count")
+        }
+        # Persist asynchronously so HTTP response isn't slowed down
+        t = threading.Thread(target=persist_snapshot, args=(snapshot,), daemon=True)
+        t.start()
+    except Exception as e:
+        logger.warning(f"Error scheduling metrics persist: {e}")
+
+# --------------------
 # Prediction utility
 # --------------------
 def predict_from_payload(payload):
@@ -218,6 +248,8 @@ def predict():
     finally:
         elapsed_ms = (time() - start_time) * 1000.0
         record_latency(elapsed_ms)
+        # schedule async persist (safe, non-blocking)
+        _maybe_persist_metrics_async()
 
 @app.route("/explain", methods=["POST"])
 def explain():
@@ -239,6 +271,8 @@ def explain():
     finally:
         elapsed_ms = (time() - start_time) * 1000.0
         record_latency(elapsed_ms)
+        # schedule async persist (safe, non-blocking)
+        _maybe_persist_metrics_async()
 
 @app.route("/simulate_fix", methods=["POST"])
 def simulate_fix():
@@ -256,6 +290,8 @@ def simulate_fix():
     finally:
         elapsed_ms = (time() - start_time) * 1000.0
         record_latency(elapsed_ms)
+        # schedule async persist (safe, non-blocking)
+        _maybe_persist_metrics_async()
 
 @app.route("/metrics", methods=["GET"])
 def metrics():

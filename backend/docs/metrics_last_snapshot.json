@@ -1,0 +1,12 @@
+﻿{
+    "ts":  1762065315,
+    "metrics":  {
+                    "requests_total":  315,
+                    "predict_requests":  315,
+                    "explain_requests":  0,
+                    "simulate_requests":  0,
+                    "latency_median_ms":  0.0,
+                    "latency_p95_ms":  5.222320556640625,
+                    "latency_count":  315
+                }
+}
